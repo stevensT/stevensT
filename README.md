@@ -2,14 +2,25 @@
 
 # Trevor Stevens
 
-**Network engineer · Combat rescue aviator · Tucson, AZ**
+### Network Engineer & Infrastructure Enthusiast
 
-I fly on the HH-60W and build networks here in Tucson. At home, I run a lab with Proxmox, TrueNAS, and Kubernetes. My blog is where I put the troubleshooting notes I wish I’d found on the first search.
+Networking · Infrastructure · Automation · Self-Hosting · AI
 
-### Tools I built for myself
+I build networks, automate infrastructure, and develop tools that solve problems I encounter in everyday life. My homelab is where I experiment, break things, and figure out how to make them better.
 
-- [**Bingo**](https://github.com/stevensT/bingo-hud) keeps my Claude Code and Codex limits in the corner of my Windows desktop so I can see when they reset without leaving my editor.
-- [**Rescue**](https://github.com/stevensT/Garmin_Watchface) puts local and Zulu time on my Garmin. I can change the layout right on the watch.
-- [**Per Diem Tracker**](https://github.com/stevensT/per-diem-tracker) lets me log expenses offline on my phone and export an Excel report when I get home.
+### What I'm working on
 
-[Portfolio](https://stanferd.dev) · [Homelab notes & blog](https://stanferd.dev/blog) · [Around the web](https://stanferd.io)
+- **Infrastructure** — Virtualization, Kubernetes, storage and networking.
+- **Automation** — Self-hosted workflows and AI-powered productivity.
+- **Development** — Practical applications and open-source tools.
+- **Homelab** — Documenting deployments, experiments and lessons learned.
+
+### My technology stack
+
+`Proxmox` `TrueNAS` `Kubernetes` `Docker` `Linux` `Home Assistant` `n8n` `Python` `C#` `TypeScript`
+
+### Beyond the keyboard
+
+Helicopter aviator, mountain biker, father, and lifelong tinkerer.
+
+🌐 [Website](https://stanferd.dev) · [Homelab notes & blog](https://stanferd.dev/blog) · [Around the web](https://stanferd.io)
