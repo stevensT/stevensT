@@ -1,3 +1,5 @@
+![Stanferd](./assets/banner.png)
+
 `stanferd@csar:~$ whoami`
 
 # Trevor Stevens
