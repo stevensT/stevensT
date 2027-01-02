@@ -2,27 +2,23 @@
 
 `stanferd@csar:~$ whoami`
 
-# Trevor Stevens
+I fly combat rescue helicopters. The rest of the time I build networks, run a homelab, and write small tools for problems I keep running into.
 
-### Network Engineer & Infrastructure Enthusiast
+`Proxmox` `TrueNAS` `Kubernetes` `Flux` `Ansible` `Docker` `Linux`
 
-Networking · Infrastructure · Automation · Self-Hosting · AI
+### Things I've built
 
-I build networks, automate infrastructure, and develop tools that solve problems I encounter in everyday life. My homelab is where I experiment, break things, and figure out how to make them better.
+- **[Bingo](https://github.com/stevensT/bingo-hud)**: a Windows HUD that shows how much Claude Code and Codex quota you have left. `winget install --id stevensT.Bingo --exact`
+- **[Rescue](https://github.com/stevensT/Garmin_Watchface)**: a minimal Garmin AMOLED watch face with a Zulu time line.
+- **[Per Diem Tracker](https://github.com/stevensT/per-diem-tracker)**: a single-file expense tracker that exports to Excel.
 
-### What I'm working on
+### The homelab
 
-- **Infrastructure** — Virtualization, Kubernetes, storage and networking.
-- **Automation** — Self-hosted workflows and AI-powered productivity.
-- **Development** — Practical applications and open-source tools.
-- **Homelab** — Documenting deployments, experiments and lessons learned.
+A three-node k3s cluster run with Flux and Ansible, alongside Proxmox and TrueNAS. I write up what breaks and how I fixed it:
 
-### My technology stack
+- [NetBird: it wasn't DNS, which was the whole problem](https://stanferd.dev/blog/it-wasnt-dns)
+- [Building a Second Brain That Actually Stuck](https://stanferd.dev/blog/second-brain-that-stuck)
 
-`Proxmox` `TrueNAS` `Kubernetes` `Docker` `Linux` `Home Assistant` `n8n` `Python` `C#` `TypeScript`
+Also a mountain biker, father, and lifelong tinkerer.
 
-### Beyond the keyboard
-
-Helicopter aviator, mountain biker, father, and lifelong tinkerer.
-
-🌐 [Website](https://stanferd.dev) · [Homelab notes & blog](https://stanferd.dev/blog) · [Around the web](https://stanferd.io)
+[stanferd.dev](https://stanferd.dev) · [Blog](https://stanferd.dev/blog) · [Around the web](https://stanferd.io)
